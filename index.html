@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space App</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js"></script>
+    <style>
+        body {
+            background: black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo {
+            width: 200px;
+            height: 200px;
+            background-color: black;
+            border: 1px solid white;
+            border-radius: 30%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+        }
+
+        .logo h1 {
+            margin: 0;
+            color: white;
+            font-family: sans-serif;
+            margin-bottom: 5px;
+        }
+
+        .blockI {
+            color: white;
+            text-align: center;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        legend {
+            color: white;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        fieldset {
+            width: 300px;
+            min-height: 300px;
+            background: black;
+            padding: 7px;
+            overflow: hidden;
+        }
+
+        textarea {
+            background-color: black;
+            color: white;
+            resize: both;
+            max-width: 100%;
+            max-height: 100%;
+            box-sizing: border-box;
+        }
+
+        .reset:hover {
+            color: darkblue;
+            transform: scale(1);
+        }
+
+        /* Improving Yourself */
+
+        .blockIV {
+            width: 200px;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+            border: 1px solid white;
+            border-radius: 30%;
+            padding: 0;
+            margin-left: 55px;
+        }
+
+        .container {
+            display: block;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* Winter Arc */ 
+        .blockV {
+            width: 200px;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+            border: 1px solid white;
+            border-radius: 30%;
+            padding: 0;
+            margin-left: 55px;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    
+    <div class="logo" id="logo">
+        <header>
+            <h1>Space App</h1>
+        </header>
+    </div>
+
+    <div class="container">
+        <div class="blockI">
+            <section>
+                <h2>
+                    Welcome to Space App
+                </h2>
+            </section>
+
+            <article>
+                <p>Start at 28/9/25, 9:00pm</p>
+            </article>
+        </div>
+
+        <br>
+
+        <div class="blockII">
+            <!-- About Reset Mind -->
+            <form action="#">
+                <fieldset>
+                    <legend>Reset Mind</legend>
+                    <textarea name="#" id="#"></textarea> <br>
+                    <button type="reset" style="background-color: black; color: white; border: 1px solid black;">Reset</button>
+                </fieldset>
+                
+             </form>
+        </div>
+
+        <br>
+
+        <!-- Class นี้ทำให้เพื่อน -->
+
+        <div class="blockIII" style="display: flex; justify-content: center; align-items: center;">
+            <a href="Lw.html" style="color: blue; text-decoration: none;">Go To Lose Weight Program</a>
+        </div>
+
+        <br>
+
+        <div class="blockIV">
+            <a href="ip.html" style="color: blue; text-decoration: none; font-size: 20px;">
+                Improving Yourself
+            </a>
+        </div>
+
+        <br>
+
+        <div class="blockV">
+            <a href="winterarc.html" style="color: blue; text-decoration: none; font-size: 20px;">
+                Go to the Winter Arc
+            </a>
+        </div>
+
+        <br>
+
+    </div>
+
+    <script>
+        let logo = document.getElementById('logo');
+        logo.addEventListener('click', function() {
+            alert("Welcome to Space App");
+        });
+        
+    </script>
+    
+</body>
+</html>
